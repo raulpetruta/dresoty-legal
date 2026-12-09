@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – Dresoty</title>
+<meta name="description" content="How Dresoty handles your data: what stays on your iPhone, what is sent for AI try-on, and your rights.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<header><a class="brand" href="../">dresoty</a></header>
+<nav><a href="../">Support</a><a href="./" aria-current="page">Privacy</a><a href="../terms/">Terms</a></nav>
+
+<h1>Privacy Policy</h1>
+<p class="muted">Effective 9 December 2026 · Version 1.0</p>
+
+<div class="card">
+<strong>The short version</strong>
+<ul>
+<li>Dresoty has no accounts, no ads, no analytics and no tracking.</li>
+<li>Your body photos stay on your iPhone. The head area is covered before a photo is ever saved, and your face is never used.</li>
+<li>Only when you ask for an AI try-on, and only after you agree, is your faceless body photo and the garment photo sent to our AI provider, FASHN, to create the try-on image. They are not kept or used for training.</li>
+<li>You can switch AI try-on off and delete everything from inside the app at any time.</li>
+</ul>
+</div>
+
+<h2>Who we are</h2>
+<p>Dresoty ("the app", "we", "us") is developed and published by Raul Carlos Petru Petruța, an individual developer based in Romania, who is the data controller for the processing described here. Contact: <a href="mailto:raul.petruta.dev@protonmail.com">raul.petruta.dev@protonmail.com</a>.</p>
+
+<h2>What stays on your iPhone</h2>
+<p>The following is stored only in the app's private storage on your device. We cannot see it, and it is not uploaded to us:</p>
+<ul>
+<li><strong>Body avatar photos.</strong> When you use the body scan, the camera image is analysed on your iPhone (Apple Vision). Before anything is saved, the head area is covered with a plain shape. The uncovered camera image is never written to storage.</li>
+<li><strong>Your likes, passes, Dresser items and saved looks</strong>, including the product details shown for them (name, shop, image link, product link).</li>
+<li><strong>Your preferences</strong>: country, the categories you want to see and the shops you have switched on or off.</li>
+<li><strong>Style notes</strong> are written on your iPhone by Apple's on-device model (Apple Intelligence, when available). This text is not sent to us or to anyone else.</li>
+</ul>
+<p>Camera access is used only for the body scan. Dresoty does not access your photo library unless you choose to share or save an image yourself.</p>
+
+<h2>What leaves your iPhone, and why</h2>
+<table>
+<tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
+<tr><td>Browsing the swipe feed</td><td>Search terms (for example "dresses"), your selected country and the shop being searched. No personal identifiers.</td><td>The shops' public Shopify catalog service (Shopify Inc. and the merchant)</td></tr>
+<tr><td>AI try-on, only after you agree</td><td>Your faceless body photo and the garment photo, plus the garment type</td><td>Our backend (hosted on Cloudflare) and FASHN, the AI try-on provider</td></tr>
+<tr><td>Every try-on request</td><td>An anonymous, app-specific device key created by Apple's App Attest, used to prove the request comes from the genuine app and to apply a fair daily limit</td><td>Our backend</td></tr>
+<tr><td>Tapping "Open in store"</td><td>You leave Dresoty and visit the shop's own website</td><td>The shop (its own privacy policy applies)</td></tr>
+</table>
+
+<h3>AI try-on in detail</h3>
+<p>AI try-on is optional and off until you agree to it in the app. When you ask for a try-on:</p>
+<ol>
+<li>The app sends your faceless body photo and the product photo over an encrypted connection (HTTPS) to the Dresoty backend.</li>
+<li>The backend passes them straight to FASHN LTD (England and Wales, company 14979714), which generates the try-on image and returns it. The backend does not store or log your images.</li>
+<li>FASHN processes the images on our behalf as a processor under its Data Processing Addendum. Images are sent as inline data, so FASHN's request records hold only placeholders, not your images. Its temporary processing copy is deleted when the request finishes (with an automatic clean-up within one day), and the result is available to us for at most 60 minutes. FASHN does not use your images to train AI models.</li>
+<li>The finished image is saved only on your iPhone.</li>
+</ol>
+<p>FASHN uses sub-processors, some of them outside the European Economic Area (for example in the United States), to run its AI infrastructure. These transfers are covered by FASHN's Data Processing Addendum and appropriate safeguards such as the European Commission's Standard Contractual Clauses. FASHN's list of sub-processors is published at <a href="https://fashn.ai/legal/subprocessors">fashn.ai/legal/subprocessors</a>.</p>
+
+<h2>What our backend keeps</h2>
+<ul>
+<li>The anonymous App Attest key for your app installation, its public key and a security counter. These are deleted after 90 days without use, or immediately when you use "Delete all my data" in the app.</li>
+<li>A count of try-ons per day for that key, and a total for the whole service, so we can apply daily limits. These counts are kept for no more than 2 days.</li>
+<li>Short technical logs (time, status code, error type and a shortened key prefix) kept by Cloudflare for up to 7 days, used only to keep the service working. Logs never contain images.</li>
+</ul>
+<p>We do not know your name, email address, phone number or location, and we do not try to identify you.</p>
+
+<h2>Legal basis (EU/EEA users)</h2>
+<ul>
+<li><strong>AI try-on</strong>: your consent (GDPR Art. 6(1)(a)). You can withdraw it at any time in Profile → AI try-on. Withdrawing does not affect try-ons already made.</li>
+<li><strong>Abuse prevention and daily limits</strong> (App Attest key and counters): our legitimate interest in protecting the service and keeping its costs under control (Art. 6(1)(f)).</li>
+<li><strong>Catalog browsing</strong>: providing the feature you asked for (Art. 6(1)(b)).</li>
+</ul>
+<p>Body photos are not used to identify you, and Dresoty does not process biometric data for identification.</p>
+
+<h2>Your choices and rights</h2>
+<ul>
+<li><strong>Switch AI try-on off</strong>: Profile → AI try-on.</li>
+<li><strong>Delete your body avatar</strong>: Profile → Body avatar → Delete.</li>
+<li><strong>Delete all your data</strong>: Profile → Delete all my data. This erases everything stored on your iPhone and asks our backend to delete your device key and counters. Deleting the app also removes everything stored on your iPhone.</li>
+</ul>
+<p>Under the GDPR you have the right to access, correct, delete, restrict or object to the processing of your personal data, to data portability, and to withdraw consent. Because we hold no account data, most requests are handled directly in the app. For anything else, email <a href="mailto:raul.petruta.dev@protonmail.com">raul.petruta.dev@protonmail.com</a>; we reply within 30 days. You may also complain to your local data protection authority. In Romania this is the Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (<a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
+
+<h2>Shops and third-party content</h2>
+<p>Product names, photos and prices come from shops' public Shopify catalogs and belong to those shops. Dresoty does not sell products and does not handle payments. When you open a shop, its own terms and privacy policy apply.</p>
+
+<h2>Children</h2>
+<p>Dresoty is not directed at children under 16 and does not knowingly process their data. If you believe a child has used AI try-on, contact us and we will help remove any related data.</p>
+
+<h2>Security</h2>
+<p>All network traffic is encrypted with HTTPS. The try-on service only accepts requests from the genuine Dresoty app, verified with Apple App Attest. API keys for our providers are kept on the server and never in the app.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes in a meaningful way, for example a new AI provider, we will update this page, change the version and date above, and ask for your consent again in the app before any new kind of sharing.</p>
+
+<footer>© 2026 Raul Carlos Petru Petruța · <a href="mailto:raul.petruta.dev@protonmail.com">raul.petruta.dev@protonmail.com</a></footer>
+</main>
+</body>
+</html>
